@@ -1,198 +1,27 @@
 <div class="sort">
-  <select name="" id="">
+  <select (change)="sortProducts($event)">
     <option value="">Sort</option>
-    <option value="">Low-High</option>
-    <option value="">High-Low</option>
+    <option value="Low-High">Low-High</option>
+    <option value="High-Low">High-Low</option>
   </select>
 </div>
 <div class="card-container">
-  <mat-card class="card">
+  <mat-card class="card" *ngFor="let product of products">
     <mat-card-header>
       <mat-card-title>
-        Up to 60% off | Best offers on kitchen products
+        {{ product.title }}
       </mat-card-title>
     </mat-card-header>
 
-    <img
-      mat-card-md-image
-      src="https://m.media-amazon.com/images/I/41dannBuneL._AC_UL480_FMwebp_QL65_.jpg"
-      alt=""
-    />
+    <img mat-card-md-image [src]="product.img" alt="Alte" />
     <mat-card-subtitle>
       <small>
-        Nebelr Ionizer Car Air Purifier - Premium - Alluminium - 10 Million
-        Negative Ions - Kills 99.9…
+        {{ product.description }}
       </small>
     </mat-card-subtitle>
 
     <mat-card-content>
-      <h3>₹3,799.00 M.R.P</h3>
-    </mat-card-content>
-  </mat-card>
-
-  <mat-card class="card">
-    <mat-card-header>
-      <mat-card-title>
-        Up to 60% off | Best offers on kitchen products
-      </mat-card-title>
-    </mat-card-header>
-
-    <img
-      mat-card-md-image
-      src="https://m.media-amazon.com/images/I/61-6yDuvBxL._AC_SY175_.jpg"
-      alt=""
-    />
-    <mat-card-subtitle>
-      <small>
-        Nebelr Ionizer Car Air Purifier - Premium - Alluminium - 10 Million
-        Negative Ions - Kills 99.9…
-      </small>
-    </mat-card-subtitle>
-
-    <mat-card-content>
-      <h3>₹3,799.00 M.R.P</h3>
-    </mat-card-content>
-  </mat-card>
-
-  <mat-card class="card">
-    <mat-card-header>
-      <mat-card-title>
-        Up to 55% off | Electronics & accessories from Amazon La…
-      </mat-card-title>
-    </mat-card-header>
-
-    <img
-      mat-card-md-image
-      src="https://m.media-amazon.com/images/I/61elvNQkd3L._AC_SY175_.jpg"
-      alt=""
-    />
-    <mat-card-subtitle>
-      <small>
-        Orion S1 Smartwatch with 1.43" AMOLED Display, Functional Crown Control,
-        Bluetooth Calli…
-      </small>
-    </mat-card-subtitle>
-
-    <mat-card-content>
-      <h3>₹2,179.00</h3>
-    </mat-card-content>
-  </mat-card>
-
-  <mat-card class="card">
-    <mat-card-header>
-      <mat-card-title> Explore more </mat-card-title>
-    </mat-card-header>
-
-    <img
-      mat-card-md-image
-      src="https://m.media-amazon.com/images/I/51+uOfsyzrL._AC_SY175_.jpg"
-      alt=""
-    />
-    <mat-card-subtitle>
-      <small>
-        Play House for Kids Jumbo Size Extremely Light Weight, Waterproof Kids
-        Play Tent House for Girls…
-      </small>
-    </mat-card-subtitle>
-
-    <mat-card-content>
-      <h3>₹469.00</h3>
-    </mat-card-content>
-  </mat-card>
-
-  <mat-card class="card">
-    <mat-card-header>
-      <mat-card-title>
-        Up to 60% off | Best offers on kitchen products
-      </mat-card-title>
-    </mat-card-header>
-
-    <img
-      mat-card-md-image
-      src="https://m.media-amazon.com/images/I/41dannBuneL._AC_UL480_FMwebp_QL65_.jpg"
-      alt=""
-    />
-    <mat-card-subtitle>
-      <small>
-        Nebelr Ionizer Car Air Purifier - Premium - Alluminium - 10 Million
-        Negative Ions - Kills 99.9…
-      </small>
-    </mat-card-subtitle>
-
-    <mat-card-content>
-      <h3>₹3,799.00 M.R.P</h3>
-    </mat-card-content>
-  </mat-card>
-
-  <mat-card class="card">
-    <mat-card-header>
-      <mat-card-title>
-        Up to 60% off | Best offers on kitchen products
-      </mat-card-title>
-    </mat-card-header>
-
-    <img
-      mat-card-md-image
-      src="https://m.media-amazon.com/images/I/41dannBuneL._AC_UL480_FMwebp_QL65_.jpg"
-      alt=""
-    />
-    <mat-card-subtitle>
-      <small>
-        Nebelr Ionizer Car Air Purifier - Premium - Alluminium - 10 Million
-        Negative Ions - Kills 99.9…
-      </small>
-    </mat-card-subtitle>
-
-    <mat-card-content>
-      <h3>₹3,799.00 M.R.P</h3>
-    </mat-card-content>
-  </mat-card>
-
-  <mat-card class="card">
-    <mat-card-header>
-      <mat-card-title>
-        Up to 60% off | Best offers on kitchen products
-      </mat-card-title>
-    </mat-card-header>
-
-    <img
-      mat-card-md-image
-      src="https://m.media-amazon.com/images/I/41dannBuneL._AC_UL480_FMwebp_QL65_.jpg"
-      alt=""
-    />
-    <mat-card-subtitle>
-      <small>
-        Nebelr Ionizer Car Air Purifier - Premium - Alluminium - 10 Million
-        Negative Ions - Kills 99.9…
-      </small>
-    </mat-card-subtitle>
-
-    <mat-card-content>
-      <h3>₹3,799.00 M.R.P</h3>
-    </mat-card-content>
-  </mat-card>
-
-  <mat-card class="card">
-    <mat-card-header>
-      <mat-card-title>
-        Up to 60% off | Best offers on kitchen products
-      </mat-card-title>
-    </mat-card-header>
-
-    <img
-      mat-card-md-image
-      src="https://m.media-amazon.com/images/I/41dannBuneL._AC_UL480_FMwebp_QL65_.jpg"
-      alt=""
-    />
-    <mat-card-subtitle>
-      <small>
-        Nebelr Ionizer Car Air Purifier - Premium - Alluminium - 10 Million
-        Negative Ions - Kills 99.9…
-      </small>
-    </mat-card-subtitle>
-
-    <mat-card-content>
-      <h3>₹3,799.00 M.R.P</h3>
+      <h3>{{ product.price }}</h3>
     </mat-card-content>
   </mat-card>
 </div>
