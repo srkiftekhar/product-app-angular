@@ -1,0 +1,55 @@
+<div class="container">
+  <form
+    [formGroup]="loginData"
+    class="login-container"
+    (ngSubmit)="handleSubmit()"
+  >
+    <h1>Login</h1>
+    <div class="data">
+      <label for="email">Email: </label>
+      <input type="text" name="email" id="email" formControlName="email" />
+      <small
+        style="color: red"
+        *ngIf="
+          loginData.get('email')?.touched &&
+          loginData.get('email')?.hasError('required')
+        "
+      >
+        *Email Field is Required
+      </small>
+      <small
+        style="color: red"
+        *ngIf="
+          loginData.get('email')?.touched &&
+          loginData.get('email')?.hasError('email')
+        "
+      >
+        *Enter a Valid Email
+      </small>
+    </div>
+    <div class="data">
+      <label for="pass">Password: </label>
+      <input
+        type="password"
+        name="password"
+        id="pass"
+        formControlName="password"
+      />
+
+      <!-- Invalid pattern -->
+      <small
+        style="color: red"
+        *ngIf="
+          loginData.get('password')?.touched &&
+          loginData.get('password')?.hasError('pattern')
+        "
+      >
+        *Enter Valid Password!
+      </small>
+    </div>
+
+    <div class="data btn">
+      <button type="submit">Login</button>
+    </div>
+  </form>
+</div>

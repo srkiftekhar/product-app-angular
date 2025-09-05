@@ -1,10 +1,27 @@
 import { Component } from '@angular/core';
+import { Router } from '@angular/router';
+import { AuthService } from './services/auth.service';
 
 @Component({
   selector: 'app-root',
   templateUrl: './app.component.html',
-  styleUrls: ['./app.component.css']
+  styleUrls: ['./app.component.css'],
 })
 export class AppComponent {
+  constructor(private routes: Router, public auth: AuthService) {}
   title = 'my-app2';
+
+  loginClicked() {
+    if (this.auth.isLogin == false) {
+      alert('Enter the Username!');
+    }
+  }
+
+  onLogout() {
+    let confirmm = confirm('Are you sure wants to logout?');
+    if (confirmm) {
+      this.auth.onLogout();
+      this.routes.navigate(['/']);
+    }
+  }
 }
