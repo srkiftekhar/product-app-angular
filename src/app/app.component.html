@@ -14,10 +14,16 @@
         >Login</a
       >
     </li>
-    <li *ngIf="auth.isLogin">
+    <li *ngIf="inputBox">
+      <input class="input" type="text" />
+    </li>
+    <li *ngIf="auth.isLogin" class="search_icon">
+      <button (click)="openInputBar()"><mat-icon>search</mat-icon></button>
+    </li>
+    <li *ngIf="auth.isLogin && !inputBox">
       <a routerLinkActive="active" routerLink="home">Home</a>
     </li>
-    <li *ngIf="auth.isLogin">
+    <li *ngIf="auth.isLogin && !inputBox">
       <a routerLinkActive="active" routerLink="contact">Contact</a>
     </li>
     <li *ngIf="auth.isLogin">

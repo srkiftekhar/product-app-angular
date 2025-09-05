@@ -11,6 +11,28 @@
   scroll-snap-type: x mandatory;
 }
 
+/* sort box */
+.sort {
+  display: flex;
+  justify-content: flex-start; /* moves it to the right side */
+  margin: 20px; /* spacing around */
+}
+
+.sort select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.sort select:hover {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
 .card {
   flex: 0 0 auto;
   width: 260px; /* fix card width */

@@ -24,4 +24,9 @@ export class AppComponent {
       this.routes.navigate(['/']);
     }
   }
+
+  inputBox = false;
+  openInputBar() {
+    this.inputBox = !this.inputBox;
+  }
 }

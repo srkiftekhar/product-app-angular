@@ -3,7 +3,6 @@ nav {
   justify-content: space-between;
   align-items: center;
   background-color: rgb(238, 221, 24);
-  /* height: 50px; */
   padding: 10px;
 }
 
@@ -11,17 +10,42 @@ nav h1 {
   letter-spacing: 4px;
   color: #fff;
   font-weight: bold;
+  margin: 0;
 }
 
 nav ul {
   display: flex;
-  justify-content: space-around;
-  width: 200px;
+  /* justify-content: space-around; */
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+.search_icon button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px;
+  background-color: red;
+  border-radius: 5px;
+  border: none;
+}
+
+.search_icon button:hover {
+  cursor: pointer;
+  border: 2px solid red;
+}
+
+.search_icon mat-icon {
+  color: #fff;
+  font-size: 20px;
 }
 
 ul li {
   list-style-type: none;
-  margin: 0 3px;
+  /* margin: 0 3px; */
 }
 ul li a:hover {
   border: 1px solid red;
@@ -29,10 +53,11 @@ ul li a:hover {
 }
 ul li a {
   text-decoration: none;
-  padding: 10px;
+  padding: 8px 12px;
   background-color: red;
   color: #fff;
   border-radius: 5px;
+  display: inline-block;
 }
 
 .active {
@@ -40,11 +65,10 @@ ul li a {
   color: #fff;
 }
 
-html,
-body {
-  height: 100%;
-}
-body {
-  margin: 0;
-  font-family: Roboto, "Helvetica Neue", sans-serif;
+.input {
+  padding: 8px;
+  border-radius: 5px;
+  font-size: 12px;
+  width: 100%;
+  border: navajowhite;
 }
