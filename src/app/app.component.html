@@ -14,8 +14,14 @@
         >Login</a
       >
     </li>
-    <li *ngIf="inputBox" class="nav-search">
-      <input class="input" type="text" />
+    <li *ngIf="inputBox">
+      <input
+        class="input"
+        type="text"
+        [(ngModel)]="searchTerm"
+        (input)="onSearchChange()"
+        placeholder="Search products..."
+      />
     </li>
     <li *ngIf="auth.isLogin" class="search_icon">
       <button (click)="openInputBar()"><mat-icon>search</mat-icon></button>

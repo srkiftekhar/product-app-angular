@@ -10,11 +10,24 @@ import { Product } from '../models/product.model';
 })
 export class HomeComponent implements OnInit {
   products: Product[] = [];
+  filteredProducts: Product[] = [];
 
   constructor(private productservice: AuthService) {}
   ngOnInit() {
     this.productservice.getProductList().subscribe((data) => {
       this.products = data;
+
+      this.filteredProducts = [...this.products];
+    });
+
+    this.productservice.searchTerm$.subscribe((term) => {
+      if (!term) {
+        this.filteredProducts = this.products;
+      } else {
+        this.filteredProducts = this.products.filter((p) =>
+          p.title.toLowerCase().includes(term)
+        );
+      }
     });
   }
 

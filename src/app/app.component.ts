@@ -11,6 +11,13 @@ export class AppComponent {
   constructor(private routes: Router, public auth: AuthService) {}
   title = 'my-app2';
 
+  inputBox = false;
+  searchTerm: string = '';
+
+  openInputBar() {
+    this.inputBox = !this.inputBox;
+  }
+
   loginClicked() {
     if (this.auth.isLogin == false) {
       alert('Enter the Username!');
@@ -25,8 +32,7 @@ export class AppComponent {
     }
   }
 
-  inputBox = false;
-  openInputBar() {
-    this.inputBox = !this.inputBox;
+  onSearchChange() {
+    this.auth.setSearchTerm(this.searchTerm);
   }
 }

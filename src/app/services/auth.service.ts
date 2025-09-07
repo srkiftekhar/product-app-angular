@@ -1,7 +1,7 @@
 import { Injectable } from '@angular/core';
 import { Router } from '@angular/router';
 import { HttpClient } from '@angular/common/http';
-import { Observable } from 'rxjs';
+import { Observable, BehaviorSubject } from 'rxjs';
 import { map } from 'rxjs/operators';
 import { Product } from '../models/product.model';
 
@@ -10,6 +10,9 @@ import { Product } from '../models/product.model';
 })
 export class AuthService {
   isLogin = false;
+  private searchTermSubject = new BehaviorSubject<string>('');
+
+  searchTerm$ = this.searchTermSubject.asObservable();
 
   constructor(private routes: Router, private http: HttpClient) {}
 
@@ -36,5 +39,9 @@ export class AuthService {
         }))
       )
     );
+  }
+
+  setSearchTerm(term: string) {
+    this.searchTermSubject.next(term.toLowerCase());
   }
 }

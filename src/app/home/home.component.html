@@ -5,8 +5,9 @@
     <option value="High-Low">High-Low</option>
   </select>
 </div>
+
 <div class="card-container">
-  <mat-card class="card" *ngFor="let product of products">
+  <mat-card class="card" *ngFor="let product of filteredProducts">
     <mat-card-header>
       <mat-card-title>
         {{ product.title }}
