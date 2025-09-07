@@ -16,6 +16,7 @@ import { MatIconModule } from '@angular/material/icon';
 import { AuthGuard } from './AuthGuard/auth.guard';
 
 import { HttpClientModule } from '@angular/common/http';
+import { ScrollcardsComponent } from './scrollcards/scrollcards.component';
 
 const routes: Routes = [
   { path: '', redirectTo: 'login', pathMatch: 'full' },
@@ -25,7 +26,7 @@ const routes: Routes = [
 ];
 
 @NgModule({
-  declarations: [AppComponent, HomeComponent, LoginComponent, ContactComponent],
+  declarations: [AppComponent, HomeComponent, LoginComponent, ContactComponent, ScrollcardsComponent],
   imports: [
     BrowserModule,
     RouterModule.forRoot(routes),
