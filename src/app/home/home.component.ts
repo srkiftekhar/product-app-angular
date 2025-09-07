@@ -35,9 +35,9 @@ export class HomeComponent implements OnInit {
     const value = event.target.value;
 
     if (value === 'Low-High') {
-      this.products.sort((a, b) => a.price - b.price);
+      this.filteredProducts.sort((a, b) => a.price - b.price);
     } else if (value === 'High-Low') {
-      this.products.sort((a, b) => b.price - a.price);
+      this.filteredProducts.sort((a, b) => b.price - a.price);
     }
   }
 }
