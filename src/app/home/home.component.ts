@@ -16,7 +16,6 @@ export class HomeComponent implements OnInit {
   ngOnInit() {
     this.productservice.getProductList().subscribe((data) => {
       this.products = data;
-
       this.filteredProducts = [...this.products];
     });
 

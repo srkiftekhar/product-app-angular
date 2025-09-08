@@ -25,7 +25,7 @@ import { SwitchComponent } from './switch/switch.component';
 const routes: Routes = [
   { path: '', component: SwitchComponent },
 
-  { path: 'switch', component: SwitchComponent },
+  { path: 'switch', component: SwitchComponent, canActivate: [LoginGuard] },
 
   { path: 'login', component: LoginComponent, canActivate: [LoginGuard] },
   { path: 'home', component: HomeComponent, canActivate: [AuthGuard] },

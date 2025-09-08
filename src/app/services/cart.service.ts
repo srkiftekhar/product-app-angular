@@ -11,8 +11,17 @@ export class CartService {
 
   cartItem$ = this.cartSubject.asObservable();
 
+  count = 0;
+
   addToCart(item: any) {
+    const exist = this.cartIems.some((obj) => obj.id === item.id);
+    console.log(exist);
+    if (exist) {
+      return;
+    }
     this.cartIems.push(item);
-    this.cartSubject.next(this.cartIems);
+    this.count++;
+    // this.count = this.cartIems.length;
+    this.cartSubject.next([...this.cartIems]);
   }
 }

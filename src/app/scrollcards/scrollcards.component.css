@@ -81,7 +81,7 @@ mat-card-subtitle small {
   gap: 10px;
 }
 
-.action-btn {
+/* .action-btn {
   flex: 1;
   padding: 8px 10px;
   font-size: 14px;
@@ -95,7 +95,7 @@ mat-card-subtitle small {
 
 .action-btn:hover {
   background-color: #1565c0;
-}
+} */
 
 mat-card-content h3 {
   margin: 0;

@@ -37,6 +37,7 @@ export class AuthService {
     return this.http.get<any>(this.url).pipe(
       map((res) =>
         res.products.map((item: any) => ({
+          id: item.id,
           title: item.title,
           img: item.thumbnail,
           description: item.description,

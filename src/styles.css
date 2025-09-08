@@ -11,3 +11,21 @@ h1,
 .card-container {
   caret-color: transparent;
 }
+
+.action-btn,
+.cart-list-container button {
+  flex: 1;
+  padding: 8px 10px;
+  font-size: 14px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.action-btn:hover,
+.cart-list-container button:hover {
+  background-color: #1565c0;
+}

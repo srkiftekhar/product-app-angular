@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
 import { Router } from '@angular/router';
 import { AuthService } from './services/auth.service';
-import { style } from '@angular/animations';
+// import { style } from '@angular/animations';
+import { CartService } from './services/cart.service';
 
 @Component({
   selector: 'app-root',
@@ -9,7 +10,11 @@ import { style } from '@angular/animations';
   styleUrls: ['./app.component.css'],
 })
 export class AppComponent {
-  constructor(private routes: Router, public auth: AuthService) {}
+  constructor(
+    private routes: Router,
+    public auth: AuthService,
+    public cartService: CartService
+  ) {}
   title = 'my-app2';
 
   inputBox = false;

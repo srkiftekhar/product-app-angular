@@ -33,9 +33,10 @@
     <li *ngIf="auth.isLogin && !inputBox">
       <a routerLinkActive="active" routerLink="contact">Contact</a>
     </li>
-    <li>
+    <li *ngIf="auth.isLogin">
       <a routerLink="cart"
-        ><mat-icon style="color: black">shopping_cart</mat-icon>12</a
+        ><mat-icon style="color: black">shopping_cart</mat-icon
+        ><strong>{{ cartService.count }}</strong></a
       >
     </li>
     <li *ngIf="auth.isLogin">
