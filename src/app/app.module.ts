@@ -20,13 +20,18 @@ import { ScrollcardsComponent } from './scrollcards/scrollcards.component';
 import { RecordtableComponent } from './recordtable/recordtable.component';
 import { LoginGuard } from './AuthGuard/login.guard';
 import { CartComponent } from './cart/cart.component';
+import { SwitchComponent } from './switch/switch.component';
 
 const routes: Routes = [
-  { path: '', redirectTo: 'login', pathMatch: 'full' },
+  { path: '', component: SwitchComponent },
+
+  { path: 'switch', component: SwitchComponent },
+
   { path: 'login', component: LoginComponent, canActivate: [LoginGuard] },
   { path: 'home', component: HomeComponent, canActivate: [AuthGuard] },
   { path: 'contact', component: ContactComponent, canActivate: [AuthGuard] },
   { path: 'cart', component: CartComponent },
+  { path: 'recordtable', component: RecordtableComponent },
 ];
 
 @NgModule({
@@ -38,6 +43,7 @@ const routes: Routes = [
     ScrollcardsComponent,
     RecordtableComponent,
     CartComponent,
+    SwitchComponent,
   ],
   imports: [
     BrowserModule,
