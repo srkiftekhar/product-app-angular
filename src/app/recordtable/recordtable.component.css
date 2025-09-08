@@ -1,0 +1,106 @@
+/* Table wrapper */
+form {
+  display: block;
+  width: 95%;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+/* Table base styling */
+form table,
+form tr,
+form td,
+form th {
+  border: 1px solid #ddd;
+  border-collapse: collapse;
+}
+
+form table {
+  width: 100%;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Header row */
+form th {
+  background: #f5f5f5;
+  text-align: left;
+  padding: 12px;
+  font-weight: 600;
+}
+
+/* Table cells */
+form td {
+  padding: 10px;
+  text-align: left;
+}
+
+/* Alternate row color */
+form tr:nth-child(even) {
+  background: #fafafa;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="number"],
+select {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+/* Buttons */
+button {
+  padding: 5px 12px;
+  margin: 0 2px;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+/* Action button colors */
+button:nth-child(1) {
+  background-color: #1976d2;
+  color: #fff;
+}
+
+button:nth-child(1):hover {
+  background-color: #0d47a1;
+}
+
+button:nth-child(2) {
+  background-color: #2e7d32;
+  color: #fff;
+}
+
+button:nth-child(2):hover {
+  background-color: #1b5e20;
+}
+
+button:nth-child(3) {
+  background-color: #d32f2f;
+  color: #fff;
+}
+
+button:nth-child(3):hover {
+  background-color: #9a0007;
+}
+
+/* Add button in header */
+th button {
+  background-color: #2e7d32;
+  color: white;
+  font-weight: bold;
+}
+
+th button:hover {
+  background-color: #1b5e20;
+}

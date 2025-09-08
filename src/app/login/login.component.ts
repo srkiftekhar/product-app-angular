@@ -28,7 +28,7 @@ export class LoginComponent {
     if (this.loginData.status === 'VALID') {
       alert('Login Successfull');
       this.routes.navigate(['/home']);
-      this.auth.isLogin = true;
+      this.auth.onLogin();
     } else {
       alert('Enter the Details');
     }

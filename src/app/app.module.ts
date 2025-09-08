@@ -17,16 +17,25 @@ import { AuthGuard } from './AuthGuard/auth.guard';
 
 import { HttpClientModule } from '@angular/common/http';
 import { ScrollcardsComponent } from './scrollcards/scrollcards.component';
+import { RecordtableComponent } from './recordtable/recordtable.component';
+import { LoginGuard } from './AuthGuard/login.guard';
 
 const routes: Routes = [
   { path: '', redirectTo: 'login', pathMatch: 'full' },
-  { path: 'login', component: LoginComponent },
+  { path: 'login', component: LoginComponent, canActivate: [LoginGuard] },
   { path: 'home', component: HomeComponent, canActivate: [AuthGuard] },
   { path: 'contact', component: ContactComponent, canActivate: [AuthGuard] },
 ];
 
 @NgModule({
-  declarations: [AppComponent, HomeComponent, LoginComponent, ContactComponent, ScrollcardsComponent],
+  declarations: [
+    AppComponent,
+    HomeComponent,
+    LoginComponent,
+    ContactComponent,
+    ScrollcardsComponent,
+    RecordtableComponent,
+  ],
   imports: [
     BrowserModule,
     RouterModule.forRoot(routes),

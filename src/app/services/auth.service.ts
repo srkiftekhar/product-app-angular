@@ -10,19 +10,25 @@ import { Product } from '../models/product.model';
 })
 export class AuthService {
   isLogin = false;
-  private searchTermSubject = new BehaviorSubject<string>('');
 
+  private searchTermSubject = new BehaviorSubject<string>('');
   searchTerm$ = this.searchTermSubject.asObservable();
 
-  constructor(private routes: Router, private http: HttpClient) {}
+  constructor(private routes: Router, private http: HttpClient) {
+    const storedLogin = localStorage.getItem('isLogin');
+    this.isLogin = storedLogin === 'true';
+  }
 
   onLogin() {
     this.isLogin = true;
+    localStorage.setItem('isLogin', 'true');
     this.routes.navigate(['/home']);
   }
 
   onLogout() {
     this.isLogin = false;
+    localStorage.setItem('isLogin', 'false');
+    this.routes.navigate(['/login']);
   }
 
   url = 'https://dummyjson.com/products';

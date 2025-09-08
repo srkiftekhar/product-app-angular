@@ -62,5 +62,5 @@
 }
 
 .btn button:hover {
-  border: 1px solid red;
+  background-color: rgb(218, 42, 42);
 }

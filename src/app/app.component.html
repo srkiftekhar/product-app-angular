@@ -8,6 +8,7 @@
       <a
         *ngIf="!auth.isLogin"
         routerLinkActive="active"
+        class="login-btn"
         [routerLinkActiveOptions]="{ exact: true }"
         routerLink=""
         (click)="loginClicked()"
