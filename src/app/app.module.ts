@@ -19,12 +19,14 @@ import { HttpClientModule } from '@angular/common/http';
 import { ScrollcardsComponent } from './scrollcards/scrollcards.component';
 import { RecordtableComponent } from './recordtable/recordtable.component';
 import { LoginGuard } from './AuthGuard/login.guard';
+import { CartComponent } from './cart/cart.component';
 
 const routes: Routes = [
   { path: '', redirectTo: 'login', pathMatch: 'full' },
   { path: 'login', component: LoginComponent, canActivate: [LoginGuard] },
   { path: 'home', component: HomeComponent, canActivate: [AuthGuard] },
   { path: 'contact', component: ContactComponent, canActivate: [AuthGuard] },
+  { path: 'cart', component: CartComponent },
 ];
 
 @NgModule({
@@ -35,6 +37,7 @@ const routes: Routes = [
     ContactComponent,
     ScrollcardsComponent,
     RecordtableComponent,
+    CartComponent,
   ],
   imports: [
     BrowserModule,

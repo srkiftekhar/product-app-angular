@@ -33,6 +33,11 @@
     <li *ngIf="auth.isLogin && !inputBox">
       <a routerLinkActive="active" routerLink="contact">Contact</a>
     </li>
+    <li>
+      <a routerLink="cart"
+        ><mat-icon style="color: black">shopping_cart</mat-icon></a
+      >
+    </li>
     <li *ngIf="auth.isLogin">
       <a routerLinkActive="" routerLink="home" (click)="onLogout()">Logout</a>
     </li>

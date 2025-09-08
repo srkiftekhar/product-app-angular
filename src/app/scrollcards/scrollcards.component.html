@@ -1,20 +1,31 @@
 <div class="card-container">
   <mat-card class="card" *ngFor="let product of products">
-    <mat-card-header>
-      <mat-card-title>
-        {{ product.title }}
-      </mat-card-title>
-    </mat-card-header>
+    <div class="card-body">
+      <mat-card-header>
+        <mat-card-title>
+          {{ product.title }}
+        </mat-card-title>
+      </mat-card-header>
 
-    <img mat-card-md-image [src]="product.img" alt="Alte" />
-    <mat-card-subtitle>
-      <small>
-        {{ product.description }}
-      </small>
-    </mat-card-subtitle>
+      <img mat-card-md-image [src]="product.img" alt="Alte" />
+      <mat-card-subtitle>
+        <small>
+          {{ product.description }}
+        </small>
+      </mat-card-subtitle>
+    </div>
 
-    <mat-card-content>
+    <div class="card-price">
       <h3>{{ product.price }}</h3>
-    </mat-card-content>
+    </div>
+
+    <mat-card-footer>
+      <div class="card-actions">
+        <button class="action-btn" (click)="addToCart(product)">
+          Add to cart
+        </button>
+        <button class="action-btn">Buy</button>
+      </div>
+    </mat-card-footer>
   </mat-card>
 </div>
