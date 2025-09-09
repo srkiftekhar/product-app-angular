@@ -50,3 +50,24 @@
   font-size: 14px;
   color: #555;
 }
+
+.img-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.img-container mat-icon {
+  cursor: pointer;
+}
+
+.img-container small {
+  background-color: rgb(247, 240, 240);
+  width: 100px;
+  display: flex;
+  justify-content: space-around;
+  border-radius: 12px;
+  align-items: center;
+}

@@ -13,6 +13,7 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 // import { MatCardModule } from '@angular/material/card';
 import { MatCardModule } from '@angular/material/card';
 import { MatIconModule } from '@angular/material/icon';
+import { MatDialogModule } from '@angular/material/dialog';
 import { AuthGuard } from './AuthGuard/auth.guard';
 
 import { HttpClientModule } from '@angular/common/http';
@@ -21,6 +22,7 @@ import { RecordtableComponent } from './recordtable/recordtable.component';
 import { LoginGuard } from './AuthGuard/login.guard';
 import { CartComponent } from './cart/cart.component';
 import { SwitchComponent } from './switch/switch.component';
+import { CheckoutDialogComponent } from './cart/checkout-dialog/checkout-dialog.component';
 
 const routes: Routes = [
   { path: '', component: SwitchComponent },
@@ -44,6 +46,7 @@ const routes: Routes = [
     RecordtableComponent,
     CartComponent,
     SwitchComponent,
+    CheckoutDialogComponent,
   ],
   imports: [
     BrowserModule,
@@ -52,6 +55,7 @@ const routes: Routes = [
     BrowserAnimationsModule,
     MatCardModule,
     MatIconModule,
+    MatDialogModule,
     HttpClientModule,
     FormsModule,
   ],

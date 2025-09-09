@@ -34,11 +34,16 @@ export class AppComponent {
     let confirmm = confirm('Are you sure wants to logout?');
     if (confirmm) {
       this.auth.onLogout();
-      this.routes.navigate(['/']);
+      this.routes.navigate(['/login']);
     }
   }
 
   onSearchChange() {
     this.auth.setSearchTerm(this.searchTerm);
   }
+
+  // onSwitch!: boolean;
+  // switchComponent(data: boolean) {
+  //   this.onSwitch = data;
+  // }
 }

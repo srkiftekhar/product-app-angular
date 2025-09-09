@@ -13,7 +13,8 @@ h1,
 }
 
 .action-btn,
-.cart-list-container button {
+.cart-list-container button,
+.dialog-confirm-btn {
   flex: 1;
   padding: 8px 10px;
   font-size: 14px;

@@ -13,7 +13,7 @@ nav h1 {
   letter-spacing: 4px;
   color: black;
   font-weight: bolder;
-  margin: 0;
+  margin: 0 10px;
 }
 
 nav ul {
@@ -44,6 +44,7 @@ nav ul {
 .search_icon mat-icon {
   color: #fff;
   font-size: 20px;
+  height: 20px;
 }
 
 ul li {
@@ -79,4 +80,18 @@ ul li a.active {
   outline: none;
   border: none;
   box-shadow: none;
+}
+
+@media (max-width: 600px) {
+  .mediaQ {
+    display: none;
+  }
+}
+
+.matShopCart mat-icon {
+  vertical-align: unset !important;
+  line-height: normal !important;
+  font-size: inherit !important;
+  display: inline !important;
+  color: inherit !important;
 }
