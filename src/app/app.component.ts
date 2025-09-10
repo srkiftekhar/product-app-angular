@@ -42,8 +42,9 @@ export class AppComponent {
     this.auth.setSearchTerm(this.searchTerm);
   }
 
-  // onSwitch!: boolean;
-  // switchComponent(data: boolean) {
-  //   this.onSwitch = data;
-  // }
+  onSwitch: boolean = true;
+  switchHandler(data: boolean) {
+    this.onSwitch = data;
+    // console.log(this.onSwitch);
+  }
 }

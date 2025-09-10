@@ -25,7 +25,7 @@ import { SwitchComponent } from './switch/switch.component';
 import { CheckoutDialogComponent } from './cart/checkout-dialog/checkout-dialog.component';
 
 const routes: Routes = [
-  { path: '', component: SwitchComponent },
+  // { path: '', component: SwitchComponent },
 
   { path: 'switch', component: SwitchComponent, canActivate: [LoginGuard] },
 

@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, EventEmitter, Output } from '@angular/core';
 import { Router } from '@angular/router';
 
 @Component({
@@ -7,13 +7,17 @@ import { Router } from '@angular/router';
   styleUrls: ['./switch.component.css'],
 })
 export class SwitchComponent {
+  @Output() switch = new EventEmitter<boolean>();
+
   constructor(private router: Router) {}
 
   goToLogin() {
+    this.switch.emit(false);
     this.router.navigate(['/login']);
   }
 
   goToRecordTable() {
+    this.switch.emit(false);
     this.router.navigate(['/recordtable']);
   }
 }
