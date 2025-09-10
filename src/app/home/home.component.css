@@ -1,57 +1,21 @@
-.card-container {
+/* sort box */
+.sort {
   display: flex;
-  /* flex-direction: row; */
-  width: 85%;
-  margin: 20px auto;
-  gap: 16px;
-  overflow-x: auto;
-  overflow-y: hidden;
-  padding: 20px;
-  white-space: nowrap;
-  scroll-snap-type: x mandatory;
+  justify-content: flex-start; /* moves it to the right side */
+  margin: 20px; /* spacing around */
 }
 
-.card {
-  flex: 0 0 auto;
-  width: 260px; /* fix card width */
-  height: auto;
-  scroll-snap-align: start;
-  border-radius: 12px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-  transition: transform 0.2s ease-in-out;
-  white-space: normal; /* allow wrapping inside */
-  word-wrap: break-word; /* break long words */
-  overflow: hidden; /* clip content */
+.sort select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  transition: 0.3s ease;
 }
 
-.card img {
-  width: 100%; /* make image fit card */
-  height: 200px;
-  margin: 20px 0;
-  object-fit: contain;
-}
-
-mat-card-title,
-mat-card-subtitle {
-  display: block;
-  white-space: normal; /* wrap text inside */
-  overflow: hidden;
-  text-overflow: ellipsis; /* truncate if too long */
-}
-
-mat-card-title {
-  font-size: 16px;
-  font-weight: 600;
-  line-height: 1.2em;
-  max-height: 2.4em; /* ~2 lines */
-}
-
-mat-card-subtitle small {
-  font-size: 13px;
-  line-height: 1.4em;
-  max-height: 2.8em; /* ~2 lines */
-  overflow: hidden;
-  display: -webkit-box;
-  -webkit-line-clamp: 2; /* limit lines */
-  -webkit-box-orient: vertical;
+.sort select:hover {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
 }

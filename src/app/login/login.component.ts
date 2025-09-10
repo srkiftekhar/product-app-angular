@@ -10,7 +10,8 @@ import { AuthService } from '../services/auth.service';
 })
 export class LoginComponent {
   emailRegex = /^[^\s@]+@[^\s@]+.\[^\s@]+$/;
-  passRegex = /^[a-zA-Z0-9@]{7}$/;
+  passRegex = /^[0-9]{3}$/;
+  // passRegex = /^[a-zA-Z0-9@]{7}$/;
   loginData = new FormGroup({
     email: new FormControl('', [Validators.required, Validators.email]),
     password: new FormControl('', [
@@ -27,7 +28,7 @@ export class LoginComponent {
     if (this.loginData.status === 'VALID') {
       alert('Login Successfull');
       this.routes.navigate(['/home']);
-      this.auth.isLogin = true;
+      this.auth.onLogin();
     } else {
       alert('Enter the Details');
     }

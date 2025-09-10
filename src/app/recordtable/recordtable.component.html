@@ -1,0 +1,61 @@
+<form action="">
+  <tr>
+    <th>ID</th>
+    <th>Title</th>
+    <th>Category</th>
+    <th>Price</th>
+    <th>Stock</th>
+    <th>Brand</th>
+    <td><button (click)="addItem()">Add</button></td>
+  </tr>
+
+  <tr *ngIf="isInserting" [formGroup]="insertForm">
+    <td></td>
+    <td><input type="text" formControlName="title" /></td>
+    <td><input type="text" formControlName="category" /></td>
+    <td><input type="number" formControlName="price" /></td>
+    <td><input type="number" formControlName="stock" /></td>
+    <td><input type="text" formControlName="brand" /></td>
+    <td>
+      <button (click)="saveNew()">Add</button>
+    </td>
+  </tr>
+
+  <!-- Table rows -->
+  <tr *ngFor="let rec of recordList; let i = index">
+    <td>{{ rec.id }}</td>
+
+    <!-- Edit Mode -->
+    <td *ngIf="editIndex === i">
+      <input type="text" [(ngModel)]="editRecord.title" />
+    </td>
+    <td *ngIf="editIndex !== i">{{ rec.title }}</td>
+
+    <td *ngIf="editIndex === i">
+      <input type="text" [(ngModel)]="editRecord.category" />
+    </td>
+    <td *ngIf="editIndex !== i">{{ rec.category }}</td>
+
+    <td *ngIf="editIndex === i">
+      <input type="number" [(ngModel)]="editRecord.price" />
+    </td>
+    <td *ngIf="editIndex !== i">{{ rec.price }}</td>
+
+    <td *ngIf="editIndex === i">
+      <input type="number" [(ngModel)]="editRecord.stock" />
+    </td>
+    <td *ngIf="editIndex !== i">{{ rec.stock }}</td>
+
+    <td *ngIf="editIndex === i">
+      <input type="text" [(ngModel)]="editRecord.brand" />
+    </td>
+    <td *ngIf="editIndex !== i">{{ rec.brand }}</td>
+
+    <!-- Action Buttons -->
+    <td>
+      <button *ngIf="editIndex !== i" (click)="onEdit(i)">Edit</button>
+      <button *ngIf="editIndex === i" (click)="onUpdate(i)">Save</button>
+      <button (click)="onDelete(i)">Delete</button>
+    </td>
+  </tr>
+</form>
